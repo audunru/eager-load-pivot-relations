@@ -23,7 +23,7 @@
     "laravel/pint": "^1.0",
     "orchestra/testbench": "^11.0",
     "php-coveralls/php-coveralls": "^2.2",
-    "phpmd/phpmd": "^2.10",
+    "phpmd/phpmd": "^2.10 || ^3.0",
     "phpunit/phpunit": "^12.0"
   },
   "autoload": {
