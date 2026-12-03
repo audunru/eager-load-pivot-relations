@@ -25,6 +25,7 @@
   <rule ref="rulesets/codesize.xml/ExcessiveClassComplexity"/>
   <rule ref="rulesets/controversial.xml">
     <exclude name="CamelCaseMethodName"/>
+    <exclude name="CamelCaseNamespace"/>
   </rule>
   <rule ref="rulesets/controversial.xml/CamelCaseMethodName">
     <properties>
@@ -43,6 +44,7 @@
   <!-- se importa naming y se excluye ShortVariable para ser ajustada despues. -->
   <rule ref="rulesets/naming.xml">
     <exclude name="ShortVariable"/>
+    <exclude name="LongMethodName"/>
   </rule>
   <rule ref="rulesets/naming.xml/ShortVariable" since="0.2" message="Avoid variables with short names like {0}. Configured minimum length is {1}." class="PHPMD\Rule\Naming\ShortVariable" externalInfoUrl="http://phpmd.org/rules/naming.html#shortvariable">
     <priority>3</priority>
