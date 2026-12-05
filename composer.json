@@ -23,7 +23,7 @@
     "laravel/pint": "^1.0",
     "orchestra/testbench": "^11.0",
     "php-coveralls/php-coveralls": "^2.2",
-    "phpmd/phpmd": "^2.10",
+    "phpmd/phpmd": "^3.0",
     "phpunit/phpunit": "^12.0"
   },
   "autoload": {
@@ -51,7 +51,7 @@
     ],
     "verify": [
       "./vendor/bin/pint --test",
-      "php ./vendor/bin/phpmd src ansi phpmd-ruleset.xml",
+      "php ./vendor/bin/phpmd analyze --format ansi --ruleset phpmd-ruleset.xml src",
       "php ./vendor/bin/phpunit"
     ]
   },
