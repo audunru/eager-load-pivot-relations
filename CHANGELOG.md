@@ -1,3 +1,11 @@
+# [7.0.0](https://github.com/audunru/eager-load-pivot-relations/compare/v6.1.0...v7.0.0) (2026-12-22)
+
+* feat!: require PHP 8.4 ([#94](https://github.com/audunru/eager-load-pivot-relations/issues/94)) ([25b4b61](https://github.com/audunru/eager-load-pivot-relations/commit/25b4b615dfec6cb47d7d3461d12ce7dbfc76fc67))
+
+### BREAKING CHANGES
+
+* PHP 8.4 is now the minimum required version.
+
 # [6.1.0](https://github.com/audunru/eager-load-pivot-relations/compare/v6.0.0...v6.1.0) (2026-05-25)
 
 
