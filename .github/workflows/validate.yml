@@ -27,8 +27,8 @@ jobs:
       - name: Setup PHP with PECL extension
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
-          php-version: "8.3"
-          # Taken from https://github.com/kirschbaum-development/laravel-test-runner-container/blob/master/8.3/Dockerfile
+          php-version: "8.4"
+          # Taken from https://github.com/kirschbaum-development/laravel-test-runner-container/blob/master/8.4/Dockerfile
           extensions: mbstring, mysql, xml, xsl, zip, curl, bcmath, intl, bz2
 
       - name: Install composer dependencies
